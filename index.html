@@ -116,17 +116,27 @@
                 'music/02-mozart-eine-kleine-nachtmusik-k525-1-allegro.mp3',
                 'music/nadav_ai.mp3'
             ];
-            var VOLUME = 0.15;
+            /* Default volume for every track (0 to 1). Per-song overrides below are
+               multipliers of the default; the browser caps the final volume at 1. */
+            var DEFAULT_VOLUME = 0.15;
+            var TRACK_VOLUME_FACTOR = {
+                'music/nadav_ai.mp3': 2   // track 3: double the default (0.30)
+            };
+            function volumeFor(src) {
+                var f = TRACK_VOLUME_FACTOR[src];
+                return Math.min(1, DEFAULT_VOLUME * (typeof f === 'number' ? f : 1));
+            }
             var SHOW_ENABLE_BUTTON = false; // one-line restore: set true to show the "הפעל מוסיקה" button again
             var audio = document.getElementById('lobby-music');
             var enableBtn = document.getElementById('music-enable');
             var index = 0;
 
-            audio.volume = VOLUME;
+            audio.volume = volumeFor(PLAYLIST[0]);
 
             function loadTrack(i) {
                 index = ((i % PLAYLIST.length) + PLAYLIST.length) % PLAYLIST.length;
                 audio.src = PLAYLIST[index];
+                audio.volume = volumeFor(PLAYLIST[index]);
             }
 
             function showEnableButton(show) {
@@ -150,7 +160,7 @@
 
             function enableSound() {
                 audio.muted = false;
-                audio.volume = VOLUME;
+                audio.volume = volumeFor(PLAYLIST[index]);
                 audio.play().catch(function () {});
                 showEnableButton(false);
             }
