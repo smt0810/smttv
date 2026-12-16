@@ -104,7 +104,7 @@
             src="https://ticker.mivzakim.net/ticker/category/1?bgcolor=1d588f&speed=5000&linkcolor=ffffff&fontsize=24"></iframe>
     </div>
 
-    <!-- Background lobby music: public-domain classical recordings, see music/SOURCES.md.
+    <!-- Background lobby music: CC0 / no-attribution recordings, see music/SOURCES.md.
          The enable button is hidden (SHOW_ENABLE_BUTTON = false below); set the flag to
          true to restore it. Any first tap/key press on the page enables sound anyway. -->
     <button id="music-enable" type="button" aria-label="הפעל מוסיקה">&#128266; הפעל מוסיקה</button>
@@ -112,15 +112,14 @@
     <script>
         (function () {
             var PLAYLIST = [
-                'music/01-vivaldi-spring-rv269-1-allegro.mp3',
-                'music/02-mozart-eine-kleine-nachtmusik-k525-1-allegro.mp3',
-                'music/nadav_ai.mp3'
+                'music/01-elevator-music-pro-sensory.mp3',
+                'music/02-lobby-bossa-jazz-loop.mp3'
             ];
             /* Default volume for every track (0 to 1). Per-song overrides below are
                multipliers of the default; the browser caps the final volume at 1. */
             var DEFAULT_VOLUME = 0.15;
             var TRACK_VOLUME_FACTOR = {
-                'music/nadav_ai.mp3': 2   // track 3: double the default (0.30)
+                // no per-song overrides: both current tracks play at the default
             };
             function volumeFor(src) {
                 var f = TRACK_VOLUME_FACTOR[src];
