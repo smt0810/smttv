@@ -1,20 +1,30 @@
-# Lobby background music - public domain sources
+# Lobby background music - CC0 / no-attribution sources
 
-Both tracks are public domain compositions (Vivaldi died 1741, Mozart 1791; in
-Israel: life + 70 years) with public domain recordings (Musopen releases).
-No attribution or license fees required. Verified 2026-11-17 on the source
-pages below.
+Both tracks are marked CC0 (public domain dedication) on their source pages:
+free for commercial use, no attribution required. That keeps the lobby page
+clear of ACUM/licensing fees and of any on-screen credit line.
+Verified 2026-12-16 on the source pages below.
 
-| File | Work | Performer | Recording license | Source |
+| File | Track | Author | License | Source |
 | --- | --- | --- | --- | --- |
-| 01-vivaldi-spring-rv269-1-allegro.mp3 | Vivaldi, Spring (The Four Seasons, RV 269), I. Allegro | The Modena Chamber Orchestra (Musopen) | Public domain (Musopen release, worldwide) | https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring%2C_RV_269_-_I._Allegro.ogg |
-| 02-mozart-eine-kleine-nachtmusik-k525-1-allegro.mp3 | Mozart, Eine kleine Nachtmusik (K. 525), I. Allegro | Musopen recording (European Archive) | Public domain (Musopen release, worldwide) | https://commons.wikimedia.org/wiki/File:Mozart_K525_Serenade_in_G_Major_1_-_Allegro.ogg |
+| 01-elevator-music-pro-sensory.mp3 | Elevator Music | Pro Sensory (Alex McCulloch) | CC0 (author: "Attribution appreciated but not required") | https://opengameart.org/content/elevator-music |
+| 02-lobby-bossa-jazz-loop.mp3 | Lobby Bossa - Elevator Jazz Music (Loop) | Lots of Sounds (Elliott Labs Ltd.) | CC0: "free for commercial use, no attribution required" | https://www.lotsofsounds.com/sounds/lobby-bossa-jazz-loop-fs-883494 |
 
-Converted from OGG Vorbis to MP3 128 kbps for playback compatibility with any
-TV browser (Safari does not decode OGG Vorbis).
+Notes:
 
-## User-supplied tracks
+- 01 was downloaded as WAV (16.9 MB, 96 s) from OpenGameArt and converted to
+  MP3 192 kbps to keep the repo light and playback compatible with any TV
+  browser.
+- 02 is a 64 s seamless loop (its last bar leads back into the first); played
+  as a playlist track here, downloaded as MP3 128 kbps.
 
-| File | Note |
-| --- | --- |
-| nadav_ai.mp3 | Supplied by Nir on 2026-11-23 (15:00, MP3 128 kbps). AI-generated track; Nir confirmed the origin and approved it for lobby playback (2026-11-23). |
+## Replaced tracks (removed 2026-12-16, still in git history)
+
+- 01-vivaldi-spring-rv269-1-allegro.mp3 - Vivaldi, Spring I. Allegro, Modena
+  Chamber Orchestra (Musopen, public domain), via Wikimedia Commons.
+- 02-mozart-eine-kleine-nachtmusik-k525-1-allegro.mp3 - Mozart, Eine kleine
+  Nachtmusik I. Allegro (Musopen / European Archive, public domain), via
+  Wikimedia Commons.
+- nadav_ai.mp3 - AI-generated track supplied by Nir on 2026-11-23 and approved
+  by him for lobby playback. Its per-song volume factor (x2) was removed with
+  the track.
