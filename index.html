@@ -104,22 +104,22 @@
             src="https://ticker.mivzakim.net/ticker/category/1?bgcolor=1d588f&speed=5000&linkcolor=ffffff&fontsize=24"></iframe>
     </div>
 
-    <!-- Background lobby music: CC0 / no-attribution recordings, see music/SOURCES.md.
-         The enable button is hidden (SHOW_ENABLE_BUTTON = false below); set the flag to
-         true to restore it. Any first tap/key press on the page enables sound anyway. -->
+    <!-- Background lobby music: Pixabay Content License track (free for commercial use,
+         no attribution required), see music/SOURCES.md. The enable button is hidden
+         (SHOW_ENABLE_BUTTON = false below); set the flag to true to restore it. Any first
+         tap/key press on the page enables sound anyway. -->
     <button id="music-enable" type="button" aria-label="הפעל מוסיקה">&#128266; הפעל מוסיקה</button>
     <audio id="lobby-music" preload="auto"></audio>
     <script>
         (function () {
             var PLAYLIST = [
-                'music/01-elevator-music-pro-sensory.mp3',
-                'music/02-lobby-bossa-jazz-loop.mp3'
+                'music/01-new-age-peaceful-spa-meditation-redproductions.mp3'
             ];
             /* Default volume for every track (0 to 1). Per-song overrides below are
                multipliers of the default; the browser caps the final volume at 1. */
-            var DEFAULT_VOLUME = 0.15;
+            var DEFAULT_VOLUME = 0.20;
             var TRACK_VOLUME_FACTOR = {
-                // no per-song overrides: both current tracks play at the default
+                // no per-song overrides: the single track plays at the default
             };
             function volumeFor(src) {
                 var f = TRACK_VOLUME_FACTOR[src];
